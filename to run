@@ -1,8 +1,1 @@
-java -cp out/production/DTS_CodeOnly server.Server 5050
-
-
-
-cd ~/Downloads/DTS_CodeOnly && java -cp out/production/DTS_CodeOnly client.Client localhost 5050 Ahmad
-abdulmalekalghamdi@MacBook-Air-Abdulmalek DTS_CodeOnly % java -cp out/production/DTS_CodeOnly performance.PerformanceTest localhost 5050 5 20
-
-cd ~/Downloads/DTS_CodeOnly && java -cp out/production/DTS_CodeOnly performance.PerformanceTest localhost 5050 5 20
+.....
